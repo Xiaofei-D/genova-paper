@@ -1,0 +1,43 @@
+{
+  "source_hdf5": "data/external/GW170817_GWTC-1.hdf5",
+  "posterior_group": "IMRPhenomPv2NRT_lowSpin_posterior",
+  "cosmology": "Planck18",
+  "column_mapping": {
+    "m1_detector_frame_Msun": "m1_detector",
+    "m2_detector_frame_Msun": "m2_detector",
+    "lambda1": "lambda1",
+    "lambda2": "lambda2",
+    "costheta_jn": "costheta_jn_raw -> cos_theta_obs = abs(costheta_jn)",
+    "luminosity_distance_Mpc": "luminosity_distance_Mpc",
+    "derived": "redshift, m1 (source), m2 (source)"
+  },
+  "genova_posterior_columns": [
+    "m1",
+    "m2",
+    "lambda1",
+    "lambda2",
+    "cos_theta_obs",
+    "redshift",
+    "luminosity_distance_Mpc"
+  ],
+  "n_raw": 8078,
+  "n_dropped_nonfinite": 0,
+  "n_unfiltered": 8078,
+  "n_kept_convex_hull": 3932,
+  "hull_asset": {
+    "hull_path": "outputs/model/N21_convex_hull.npz",
+    "feature_names": [
+      "m1",
+      "m2",
+      "log10_l1",
+      "log10_l2"
+    ],
+    "max_hull_points": 1000000,
+    "random_seed": 42,
+    "log_floor": 1e-12
+  },
+  "outputs": {
+    "unfiltered_csv": "outputs/paper_products/GW170817_lowspin_posteriors_sourceframe.csv",
+    "filtered_csv": "outputs/paper_products/GW170817_posteriors_in_convex_hull.csv"
+  }
+}

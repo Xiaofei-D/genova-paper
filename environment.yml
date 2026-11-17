@@ -1,0 +1,22 @@
+# Environment used to produce the paper results.
+# The physical kilonova model (nicholl_bns_rk24) depends on the exact redback commit below.
+name: genova-paper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.3.3
+  - scipy=1.16.2
+  - h5py=3.14.0
+  - matplotlib=3.10.6
+  - pandas=2.3.2
+  - scikit-learn=1.7.2
+  - astropy=7.1.0
+  - sncosmo=2.12.1
+  - pip
+  - pip:
+      - torch==2.9.0
+      - bilby==2.6.0
+      - glasflow==0.4.1
+      - git+https://github.com/nikhil-sarin/redback.git@678587111237093ee52759127425ca7a4c1f0bc6  # master, merge of PR #387 (nicholl_bns_rk24)
+      - git+https://github.com/Xiaofei-D/Genova.git@v0.1.0  # commit 5ea3d4ff06968a9ab881c988b06dc2cd13ff413d

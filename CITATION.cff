@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Genova paper: analysis and figure reproduction"
+type: software
+doi: 10.5281/zenodo.24320348
+authors:
+  - family-names: Dong
+    given-names: Xiao-Fei
+    orcid: "https://orcid.org/0000-0001-7950-0531"
+license: MIT
+repository-code: "https://github.com/Xiaofei-D/genova-paper"
+references:
+  - type: software
+    title: Genova
+    version: v0.1.0
+    doi: 10.5281/zenodo.23811087
+    authors:
+      - family-names: Dong
+        given-names: Xiao-Fei
+        orcid: "https://orcid.org/0000-0001-7950-0531"
+preferred-citation:
+  type: article
+  title: "Probabilistic kilonova prediction from gravitational wave inferred binary neutron star parameters"
+  authors:
+    - family-names: Dong
+      given-names: Xiao-Fei
+      orcid: "https://orcid.org/0000-0001-7950-0531"
+    - family-names: Heng
+      given-names: Ik Siong
+      orcid: "https://orcid.org/0000-0002-1977-0019"
+    - family-names: Lamb
+      given-names: Gavin P.
+      orcid: "https://orcid.org/0000-0001-5169-4143"
+    - family-names: Messenger
+      given-names: Chris
+      orcid: "https://orcid.org/0000-0001-7488-5022"
+    - family-names: Sarin
+      given-names: Nikhil
+      orcid: "https://orcid.org/0000-0003-2700-1030"
+    - family-names: Rayson
+      given-names: Benjamin
+      orcid: "https://orcid.org/0009-0000-2285-8188"
+    - family-names: Tanvir
+      given-names: Nial R.
+      orcid: "https://orcid.org/0000-0003-3274-6336"
+    - family-names: Irwin
+      given-names: Jessica
+      orcid: "https://orcid.org/0000-0002-2364-2191"
+    - family-names: Wallace
+      given-names: Thomas
+      orcid: "https://orcid.org/0009-0005-5527-7749"
+    - family-names: Rosetti
+      given-names: Skye
+    - family-names: Milvang-Jensen
+      given-names: Bo
+      orcid: "https://orcid.org/0000-0002-2281-2785"
+    - family-names: Levan
+      given-names: Andrew J.
+      orcid: "https://orcid.org/0000-0001-7821-9369"
+    - family-names: Hjorth
+      given-names: Jens
+      orcid: "https://orcid.org/0000-0002-4571-2306"
+  doi: 10.48550/arXiv.2608.20262
+  year: 2026

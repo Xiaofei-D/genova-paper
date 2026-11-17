@@ -1,0 +1,13 @@
+# Downloaded inputs (Zenodo / third party), see data/README.md
+data/external/
+
+# Large or temporary outputs
+outputs/full_results/
+outputs/scratch/
+outputs/logs/
+*.png
+
+# Caches
+__pycache__/
+*.pyc
+.ruff_cache/

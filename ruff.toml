@@ -1,0 +1,33 @@
+# The analysis scripts are kept exactly as used for the paper: the files listed below
+# are not auto-formatted, and only their existing findings are ignored.
+# outputs/ holds data products and is not checked.
+extend-exclude = ["outputs"]
+
+[format]
+exclude = [
+    "scripts/01_make_pairs.py",
+    "scripts/02_make_parameters.py",
+    "scripts/03_generate_spectra.py",
+    "scripts/04_train_flow.py",
+    "scripts/05_export_convex_hull.py",
+    "scripts/09_gw170817_posterior.py",
+    "figures/fig08_gw170817_domain.py",
+    "figures/fig09_at2017gfo.py",
+    # Formatting of these files is intentionally preserved as used for the paper.
+    "paper_config.py",
+    "scripts/06_testset_chunk.py",
+    "scripts/07_testset_combine.py",
+    "figures/fig04_example_lightcurve.py",
+    "figures/fig05_case_comparison.py",
+    "figures/fig06_testset_residuals.py",
+    "figures/fig03_training_spectra.py",
+    "figures/fig07_k17_comparison.py",
+]
+
+[lint.per-file-ignores]
+"scripts/01_make_pairs.py" = ["F841", "FURB122", "SIM102", "UP006", "UP035", "UP045"]
+"scripts/02_make_parameters.py" = ["EXE001", "I001", "SIM118"]
+"scripts/03_generate_spectra.py" = ["EXE001", "I001", "SIM118"]
+"scripts/04_train_flow.py" = ["BLE001", "C408", "EXE001", "RUF013", "S110", "UP006", "UP035"]
+"scripts/09_gw170817_posterior.py" = ["SIM118"]
+"figures/fig09_at2017gfo.py" = ["I001"]
