@@ -16,6 +16,8 @@ This repository contains the scripts used to generate the paper training data, t
 ```
 environment.yml       Environment used for the paper
 paper_config.py       shared priors, preprocessing settings and bands
+CITATION.cff          citation metadata
+LICENSE               licence of the code (MIT)
 
 scripts/              analysis pipeline
 figures/              scripts used to make the paper figures
