@@ -55,9 +55,9 @@ Downloaded files should be placed under `data/external/` by default. If you are 
 | Training spectra              | `data/external/bns_spec_w20_rk24.h5`     | Zenodo                                                       | training, Fig. 3                   |
 | Train/validation/test splits  | `data/external/splits/`                  | Zenodo (`splits.zip`)                                        | training and evaluation            |
 | Full test-set evaluation      | `outputs/full_results/testset_full.h5`   | Zenodo                                                       | Fig. 6 summary (step 08)           |
-| GW170817 posterior            | `data/external/GW170817_GWTC-1.hdf5`     | [GWTC-1](https://dcc.ligo.org/public/0157/P1800370/005/GW170817_GWTC-1.hdf5) | Figs. 8–9                          |
+| GW170817 posterior            | `data/external/GW170817_GWTC-1.hdf5`     | [GWTC-1](https://dcc.ligo.org/LIGO-P1800370/public) | Figs. 8–9                          |
 | Kasen et al. (2017) models    | `data/external/kasen/` (3 files listed in `figures/fig07_k17_comparison.py`) | [Kasen model grid](https://github.com/dnkasen/Kasen_Kilonova_Models_2017/tree/master/systematic_kilonova_model_grid) | Fig. 7                             |
-| VISTA Y/J/Ks system responses | `data/external/filters/vista_{y,j,ks}.dat` | SVO: [Y](https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=Paranal/VISTA.Y), [J](https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=Paranal/VISTA.J), [Ks](https://svo2.cab.inta-csic.es/theory/fps/getdata.php?format=ascii&id=Paranal/VISTA.Ks) | Fig. 9                             |
+| VISTA Y/J/Ks system responses | `data/external/filters/vista_{y,j,ks}.dat` | [SVO](https://svo2.cab.inta-csic.es/theory/fps/index.php?mode=browse&gname=Paranal&gname2=VISTA&asttype=): Y, J, Ks | Fig. 9                             |
 | Published Genova surrogate    | `outputs/model/`                         | repository                                                   | Figs. 4–9                          |
 | Compact figure products       | `outputs/paper_products/`                | repository                                                   | direct figure reproduction         |
 
