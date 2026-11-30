@@ -17,7 +17,7 @@ The files in this directory are identical to the reference surrogate distributed
   physical units;
 - `N21_convex_hull.npz`: the convex hull of the training binaries, which defines the model's domain.
 
-## Training provenance
+## Train the model
 
 - The flow was trained with `scripts/04_train_flow.py` using `paper_config.py`.
 - Training inputs: `parameter.h5`, `bns_spec_w20_rk24.h5` and the archived train/validation/test splits
@@ -27,8 +27,3 @@ The files in this directory are identical to the reference surrogate distributed
   `678587111237093ee52759127425ca7a4c1f0bc6`.
 - The architecture and training settings are documented in the paper, in `N21_flow_config.json` and in
   the scripts. The full software environment is recorded in `environment.yml`.
-
-## Reproducibility
-
-Retraining on different hardware or software environments is not expected to reproduce the trained
-weights bitwise.
